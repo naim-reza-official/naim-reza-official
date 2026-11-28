@@ -1,19 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:1F6FEB,100:58A6FF&height=220&section=header&text=Naim%20Reza&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Accounting%20%26%20Technology&descAlignY=64&descSize=20" width="100%" alt="Naim Reza" />
-
-<a href="https://naimreza.com">
-  <img src="https://naimreza.com/storage/2026/11/naim-reza-web-logo.webp" height="64" alt="Naim Reza logo" />
-</a>
-
-<br /><br />
-
-<a href="https://naimreza.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Articled+Student+at+Mahfel+Huq+%26+Co.;Accounting+%26+Information+Systems+background;WordPress+and+WooCommerce+developer;Building+useful+tools+for+real+work" alt="Typing intro" />
-</a>
-
-<br />
-
 <a href="https://naimreza.com"><img src="https://img.shields.io/badge/Website-naimreza.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://linkedin.com/in/naim-reza"><img src="https://img.shields.io/badge/LinkedIn-naim--reza-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://facebook.com/naimreza.nr"><img src="https://img.shields.io/badge/Facebook-naimreza.nr-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
