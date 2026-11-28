@@ -9,18 +9,7 @@
 
 <br />
 
-<table>
-<tr>
-<td width="32%" align="center" valign="middle">
-  <a href="https://naimreza.com">
-    <img src="https://naimreza.com/storage/naim-reza-hero.webp" width="240" alt="Naim Reza" />
-  </a>
-  <br /><br />
-  <sub>📍 Dhaka, Bangladesh</sub>
-</td>
-<td width="68%" valign="middle">
-
-### 👋 Hello, I'm Naim
+## 👋 Hello, I'm Naim
 
 I am an Articled Student at **Mahfel Huq & Co.** in Dhaka. My academic background is in Accounting & Information Systems, and I have spent more than six years building websites and small web tools.
 
@@ -29,10 +18,7 @@ My work has two sides that fit together well. One side is understanding how a bu
 <img src="https://img.shields.io/badge/CA-In%20Progress-1F6FEB?style=flat-square" alt="CA in progress" />
 <img src="https://img.shields.io/badge/Digital%20Projects-43%2B-2EA043?style=flat-square" alt="43 plus projects" />
 <img src="https://img.shields.io/badge/Digital%20Experience-6%2B%20Years-8957E5?style=flat-square" alt="6 plus years" />
-
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-6E7681?style=flat-square" alt="Dhaka, Bangladesh" />
 
 <br />
 
