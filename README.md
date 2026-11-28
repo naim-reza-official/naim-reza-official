@@ -1,5 +1,11 @@
 <div align="center">
 
+<a href="https://naimreza.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Articled+Student+at+Mahfel+Huq+%26+Co.;Accounting+%26+Information+Systems+background;WordPress+and+WooCommerce+developer;Building+useful+tools+for+real+work" alt="Typing intro" />
+</a>
+
+<br />
+
 <a href="https://naimreza.com"><img src="https://img.shields.io/badge/Website-naimreza.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://linkedin.com/in/naim-reza"><img src="https://img.shields.io/badge/LinkedIn-naim--reza-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://facebook.com/naimreza.nr"><img src="https://img.shields.io/badge/Facebook-naimreza.nr-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
@@ -15,10 +21,9 @@ I am an Articled Student at **Mahfel Huq & Co.** in Dhaka. My academic backgroun
 
 My work has two sides that fit together well. One side is understanding how a business runs, from the books to the audit trail. The other side is building digital tools that make that work easier for the people doing it.
 
-<img src="https://img.shields.io/badge/CA-In%20Progress-1F6FEB?style=flat-square" alt="CA in progress" />
-<img src="https://img.shields.io/badge/Digital%20Projects-43%2B-2EA043?style=flat-square" alt="43 plus projects" />
-<img src="https://img.shields.io/badge/Digital%20Experience-6%2B%20Years-8957E5?style=flat-square" alt="6 plus years" />
-<img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-6E7681?style=flat-square" alt="Dhaka, Bangladesh" />
+<p>
+<img src="https://img.shields.io/badge/CA-In%20Progress-1F6FEB?style=flat-square" alt="CA in progress" />&nbsp;<img src="https://img.shields.io/badge/Digital%20Projects-43%2B-2EA043?style=flat-square" alt="43 plus projects" />&nbsp;<img src="https://img.shields.io/badge/Digital%20Experience-6%2B%20Years-8957E5?style=flat-square" alt="6 plus years" />&nbsp;<img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-6E7681?style=flat-square" alt="Dhaka, Bangladesh" />
+</p>
 
 <br />
 
