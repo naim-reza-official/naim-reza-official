@@ -1,94 +1,44 @@
 
-<!-- ================================================= -->
-<!-- NAIM REZA | GITHUB PROFILE -->
-<!-- ================================================= -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080C18,50:10264A,100:0879C9&text=NAIM%20REZA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Technology%20%7C%20Business%20%7C%20Finance&descSize=17&descAlignY=58" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naim+Reza.;Articled+Student+%26+Web+Developer.;Co-Founder+of+Digital+Dev+House." alt="Introduction" />
 
-<a href="https://naimreza.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Articled+Student+%40+Mahfel+Huq+%26+Co.;Co-Founder+%40+Digital+Dev+House;Web+Developer+%7C+Technology+Enthusiast;Building+Ideas+Into+Digital+Solutions" />
-</a>
-
-<br/>
-
-<a href="https://naimreza.com">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://digitaldevhouse.com">
-<img src="https://img.shields.io/badge/DIGITAL%20DEV%20HOUSE-Explore-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<br/><br/>
+<p>
+  <a href="https://naimreza.com">naimreza.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://digitaldevhouse.com">Digital Dev House</a>
+  &nbsp;·&nbsp;
+  <a href="https://mahfelhuq.com">Mahfel Huq & Co.</a>
+</p>
 
 </div>
 
 ---
 
-<img align="right" width="36%" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
-
-### `whoami`
-
-Hey! I'm **Naim Reza**, an aspiring finance professional and technology enthusiast from Bangladesh.
-
-Currently pursuing my professional journey as an **Articled Student at Mahfel Huq & Co.**, while continuing to explore software development, business technology and entrepreneurship.
-
-I'm also the **Co-Founder of Digital Dev House**, a digital solutions company focused on helping businesses grow through technology.
-
-I enjoy working at the intersection of business and technology.
-
-- 💼 Articled Student @ Mahfel Huq & Co.
-- 🚀 Co-Founder @ Digital Dev House
-- 💻 Web Developer & Software Enthusiast
-- 📊 Interested in Accounting, Auditing & Finance
-- 🌍 Based in Dhaka, Bangladesh
-
-<br clear="right"/>
-
----
-
-### `tech_stack`
-
-**Languages & Development**
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,wordpress,bootstrap,jquery&theme=dark" />
-</p>
-
-**Tools & Platforms**
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,cloudflare&theme=dark" />
-</p>
-
----
-
-### `what_i_do`
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="middle">
 
-#### ◈ Web Development
+## Naim Reza
 
-- WordPress Development
-- Custom WordPress Plugins
-- PHP & MySQL Applications
-- Static Websites
-- Website Security
-- Business Websites
+**Articled Student · Web Developer · Co-Founder**
+
+I'm a technology enthusiast and aspiring finance professional based in Dhaka, Bangladesh.
+
+Currently pursuing my Chartered Accountancy journey at **Mahfel Huq & Co.**, while contributing to the digital industry as Co-Founder of **Digital Dev House**.
+
+I enjoy combining business knowledge with technology to build practical digital solutions.
+
+**Currently focused on**
+- Accounting, Auditing & Finance
+- Web Development & Software Solutions
+- Business Technology & Automation
+- Entrepreneurship
 
 </td>
-<td width="50%" valign="top">
+<td width="40%" align="center" valign="middle">
 
-#### ◈ Business & Finance
-
-- Accounting & Financial Reporting
-- Audit & Assurance
-- Business Process Automation
-- Software for Business Operations
-- Technology-driven Solutions
+<img src="https://naimreza.com/storage/naim-reza-hero.webp" width="100%" alt="Naim Reza"/>
 
 </td>
 </tr>
@@ -96,72 +46,105 @@ I enjoy working at the intersection of business and technology.
 
 ---
 
-### `building_at_digital_dev_house`
+## Professional Journey
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / Professional Career
+
+**Articled Student**
+
+Mahfel Huq & Co.
+
+Developing professional experience in accounting, auditing, financial reporting and assurance.
+
+<a href="https://mahfelhuq.com">Visit Website ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / Entrepreneurship
+
+**Co-Founder**
+
+Digital Dev House
+
+Building digital experiences and technology-driven solutions for businesses.
+
+<a href="https://digitaldevhouse.com">Visit Website ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## Technologies & Tools
+
+**Development**
+
+`HTML` `CSS` `JavaScript` `PHP` `MySQL` `WordPress` `Bootstrap` `jQuery`
+
+**Tools & Platforms**
+
+`Git` `GitHub` `VS Code` `Cloudflare` `Linux`
+
+**Areas of Interest**
+
+`Web Development` `Software Development` `Accounting` `Auditing` `Finance` `Business Automation`
+
+---
+
+## Selected Work
+
+| Project | Description |
+|:--|:--|
+| MediCare POS | Pharmacy inventory and accounting application |
+| Thermal Print Pro | WooCommerce thermal receipt plugin |
+| MHC Private Vault | Private document management system |
+| MHC Forum | Private community platform |
+| Corporate Websites | Business and professional web solutions |
+
+More about my work: **[naimreza.com](https://naimreza.com)**
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://digitaldevhouse.com">
-<img width="90%" src="https://img.shields.io/badge/DIGITAL_DEV_HOUSE-1B4CD2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=58a6ff&line=388bfd&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Contribution Graph"/>
 
-**Turning business challenges into digital solutions.**
+<br/>
 
-As Co-Founder, I contribute to building digital products and technology services for businesses.
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Statistics"/>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages"/>
 
 </div>
 
 ---
 
-### `github_analytics`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080C18&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080C18&title_color=38BDF8&text_color=CBD5E1"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=080C18&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B"/>
-
-</div>
-
----
-
-### `contribution_activity`
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=080C18&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
-
-</div>
-
----
-
-### `connect_with_me`
+## Let's Connect
 
 <div align="center">
 
 <a href="https://naimreza.com">
-<img src="https://img.shields.io/badge/Website-080C18?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff"/>
 </a>
 <a href="https://digitaldevhouse.com">
-<img src="https://img.shields.io/badge/Digital_Dev_House-080C18?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Company-Digital%20Dev%20House-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff"/>
 </a>
 <a href="mailto:naim@naimreza.com">
-<img src="https://img.shields.io/badge/Email-080C18?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-161b22?style=flat-square&logo=gmail&logoColor=58a6ff"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=1D4ED8&style=flat-square"/>
+**Building with purpose. Learning without limits.**
 
-<br/><br/>
-
-**Think. Build. Improve. Repeat.**
-
-<sub>© Naim Reza | Built with curiosity and a passion for technology.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0879C9,100:080C18&height=100&section=footer"/>
+<sub>© Naim Reza</sub>
 
 </div>
