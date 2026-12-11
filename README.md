@@ -1,149 +1,132 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naim+Reza.;Articled+Student+%26+Web+Developer.;Co-Founder+of+Digital+Dev+House." alt="Introduction" />
+# NAIM REZA
 
-<p>
-  <a href="https://naimreza.com">naimreza.com</a>
-  &nbsp;·&nbsp;
-  <a href="https://digitaldevhouse.com">Digital Dev House</a>
-  &nbsp;·&nbsp;
-  <a href="https://mahfelhuq.com">Mahfel Huq & Co.</a>
-</p>
+**Articled Student · Web Developer · Co-Founder**
+
+Dhaka, Bangladesh
+
+[Personal Website](https://naimreza.com) &nbsp; / &nbsp; [Digital Dev House](https://digitaldevhouse.com) &nbsp; / &nbsp; [Email](mailto:naim@naimreza.com)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="middle">
+## About
 
-## Naim Reza
+I am Naim Reza, an Articled Student at **Mahfel Huq & Co.** and Co-Founder of **Digital Dev House**.
 
-**Articled Student · Web Developer · Co-Founder**
+My professional interests span accounting, auditing, finance, software development and business technology.
 
-I'm a technology enthusiast and aspiring finance professional based in Dhaka, Bangladesh.
+With a background in web development, I enjoy exploring how technology can solve practical business problems and create better digital experiences.
 
-Currently pursuing my Chartered Accountancy journey at **Mahfel Huq & Co.**, while contributing to the digital industry as Co-Founder of **Digital Dev House**.
-
-I enjoy combining business knowledge with technology to build practical digital solutions.
-
-**Currently focused on**
-- Accounting, Auditing & Finance
-- Web Development & Software Solutions
-- Business Technology & Automation
-- Entrepreneurship
-
-</td>
-<td width="40%" align="center" valign="middle">
-
-<img src="https://naimreza.com/storage/naim-reza-hero.webp" width="100%" alt="Naim Reza"/>
-
-</td>
-</tr>
-</table>
+I believe in continuous learning, thoughtful problem-solving and building things that serve a real purpose.
 
 ---
 
-## Professional Journey
+## Professional Experience
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / Professional Career
-
+### Mahfel Huq & Co.
 **Articled Student**
 
-Mahfel Huq & Co.
+Currently developing professional knowledge and practical experience in:
 
-Developing professional experience in accounting, auditing, financial reporting and assurance.
+- Audit and Assurance
+- Financial Reporting
+- Accounting and Finance
+- Professional Practice
 
-<a href="https://mahfelhuq.com">Visit Website ↗</a>
+[mahfelhuq.com](https://mahfelhuq.com)
 
-</td>
-<td width="50%" valign="top">
-
-### 02 / Entrepreneurship
-
+### Digital Dev House
 **Co-Founder**
 
-Digital Dev House
+Building digital solutions and helping businesses establish and improve their digital presence.
 
-Building digital experiences and technology-driven solutions for businesses.
+Areas of work:
 
-<a href="https://digitaldevhouse.com">Visit Website ↗</a>
+- Web Development
+- Software Development
+- Business Applications
+- UI/UX and Graphics Design
+- Digital Solutions
 
-</td>
-</tr>
-</table>
+[digitaldevhouse.com](https://digitaldevhouse.com)
 
 ---
 
-## Technologies & Tools
+## Technical Expertise
 
-**Development**
+| Category | Technologies |
+|:--|:--|
+| Frontend | HTML, CSS, JavaScript, Bootstrap, jQuery |
+| Backend | PHP |
+| Database | MySQL |
+| CMS | WordPress |
+| Development | Custom Plugins, Web Applications, Static Websites |
+| Tools | Git, GitHub, VS Code |
+| Infrastructure | Cloudflare, Web Hosting, Website Security |
 
-`HTML` `CSS` `JavaScript` `PHP` `MySQL` `WordPress` `Bootstrap` `jQuery`
+---
 
-**Tools & Platforms**
+## Areas of Interest
 
-`Git` `GitHub` `VS Code` `Cloudflare` `Linux`
+**01 — Technology**
 
-**Areas of Interest**
+Web technologies, software engineering, application development and automation.
 
-`Web Development` `Software Development` `Accounting` `Auditing` `Finance` `Business Automation`
+**02 — Accounting & Finance**
+
+Financial reporting, auditing, accounting standards and business operations.
+
+**03 — Entrepreneurship**
+
+Digital business, product development, business strategy and technology-driven solutions.
 
 ---
 
 ## Selected Work
 
-| Project | Description |
+A selection of areas and projects from my development journey.
+
+| Project | Focus |
 |:--|:--|
-| MediCare POS | Pharmacy inventory and accounting application |
-| Thermal Print Pro | WooCommerce thermal receipt plugin |
-| MHC Private Vault | Private document management system |
-| MHC Forum | Private community platform |
-| Corporate Websites | Business and professional web solutions |
+| Stock Flow | Wholesale Inventory Management |
+| Audit Software | Audit and Financial Workflow |
+| WordPress Plugins | Custom Website Functionality |
+| Business Websites | Corporate and Professional Web Solutions |
+| Internal Applications | Business Process Management |
 
-More about my work: **[naimreza.com](https://naimreza.com)**
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=58a6ff&line=388bfd&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Contribution Graph"/>
-
-<br/>
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Statistics"/>
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages"/>
-
-</div>
+Explore my work and projects at [naimreza.com](https://naimreza.com).
 
 ---
 
-## Let's Connect
+## Beyond the Code
+
+I enjoy learning about the intersection of business, finance and technology.
+
+My goal is to continue developing professionally in accounting and auditing while contributing to the technology industry through meaningful digital products and solutions.
+
+---
+
+## Get in Touch
+
+Interested in technology, business, finance or collaboration?
+
+Feel free to connect.
+
+| Platform | Link |
+|:--|:--|
+| Website | [naimreza.com](https://naimreza.com) |
+| Company | [digitaldevhouse.com](https://digitaldevhouse.com) |
+| Email | [naim@naimreza.com](mailto:naim@naimreza.com) |
+
+---
 
 <div align="center">
 
-<a href="https://naimreza.com">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff"/>
-</a>
-<a href="https://digitaldevhouse.com">
-<img src="https://img.shields.io/badge/Company-Digital%20Dev%20House-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff"/>
-</a>
-<a href="mailto:naim@naimreza.com">
-<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-161b22?style=flat-square&logo=gmail&logoColor=58a6ff"/>
-</a>
-
-<br/><br/>
-
-**Building with purpose. Learning without limits.**
+**Think Clearly. Build Thoughtfully. Keep Growing.**
 
 <sub>© Naim Reza</sub>
 
