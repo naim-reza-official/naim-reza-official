@@ -7,124 +7,174 @@
 
 Dhaka, Bangladesh
 
-[Personal Website](https://naimreza.com) &nbsp; / &nbsp; [Digital Dev House](https://digitaldevhouse.com) &nbsp; / &nbsp; [Email](mailto:naim@naimreza.com)
+[Website](https://naimreza.com) &nbsp; · &nbsp;
+[Digital Dev House](https://digitaldevhouse.com) &nbsp; · &nbsp;
+[Email](mailto:naim@naimreza.com)
 
 </div>
 
 ---
 
-## About
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-I am Naim Reza, an Articled Student at **Mahfel Huq & Co.** and Co-Founder of **Digital Dev House**.
+### ABOUT ME
 
-My professional interests span accounting, auditing, finance, software development and business technology.
+I'm Naim Reza, an Articled Student at **Mahfel Huq & Co.** and Co-Founder of **Digital Dev House**.
 
-With a background in web development, I enjoy exploring how technology can solve practical business problems and create better digital experiences.
+My interests combine accounting, auditing, finance and technology. I enjoy building practical digital solutions and exploring how technology can improve business operations.
 
-I believe in continuous learning, thoughtful problem-solving and building things that serve a real purpose.
+</td>
+<td width="50%" valign="top">
+
+### CURRENTLY
+
+**Professional Career**
+
+Articled Student  
+Mahfel Huq & Co.
+
+**Entrepreneurship**
+
+Co-Founder  
+Digital Dev House
+
+**Location**
+
+Dhaka, Bangladesh
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Professional Experience
+## PROFESSIONAL EXPERIENCE
 
-### Mahfel Huq & Co.
-**Articled Student**
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-Currently developing professional knowledge and practical experience in:
+**01 / MAHFEL HUQ & CO.**
 
-- Audit and Assurance
+Articled Student
+
+- Audit & Assurance
 - Financial Reporting
-- Accounting and Finance
+- Accounting & Finance
 - Professional Practice
 
-[mahfelhuq.com](https://mahfelhuq.com)
+<a href="https://mahfelhuq.com">mahfelhuq.com ↗</a>
 
-### Digital Dev House
-**Co-Founder**
+</td>
+<td width="50%" valign="top">
 
-Building digital solutions and helping businesses establish and improve their digital presence.
+**02 / DIGITAL DEV HOUSE**
 
-Areas of work:
+Co-Founder
 
 - Web Development
 - Software Development
 - Business Applications
-- UI/UX and Graphics Design
 - Digital Solutions
 
-[digitaldevhouse.com](https://digitaldevhouse.com)
+<a href="https://digitaldevhouse.com">digitaldevhouse.com ↗</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Technical Expertise
+## TECHNICAL EXPERTISE
 
-| Category | Technologies |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**DEVELOPMENT**
+
+| Category | Skills |
 |:--|:--|
-| Frontend | HTML, CSS, JavaScript, Bootstrap, jQuery |
+| Frontend | HTML, CSS, JavaScript |
+| Frameworks | Bootstrap, jQuery |
 | Backend | PHP |
 | Database | MySQL |
 | CMS | WordPress |
-| Development | Custom Plugins, Web Applications, Static Websites |
+
+</td>
+<td width="50%" valign="top">
+
+**TOOLS & SPECIALITIES**
+
+| Category | Skills |
+|:--|:--|
+| Development | Custom Plugins, Web Apps |
+| Websites | Static & Dynamic Websites |
 | Tools | Git, GitHub, VS Code |
-| Infrastructure | Cloudflare, Web Hosting, Website Security |
+| Security | Website Security |
+| Infrastructure | Hosting, Cloudflare |
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Areas of Interest
+## SELECTED PROJECTS
 
-**01 — Technology**
-
-Web technologies, software engineering, application development and automation.
-
-**02 — Accounting & Finance**
-
-Financial reporting, auditing, accounting standards and business operations.
-
-**03 — Entrepreneurship**
-
-Digital business, product development, business strategy and technology-driven solutions.
-
----
-
-## Selected Work
-
-A selection of areas and projects from my development journey.
-
-| Project | Focus |
+| PROJECT | DESCRIPTION |
 |:--|:--|
 | Stock Flow | Wholesale Inventory Management |
-| Audit Software | Audit and Financial Workflow |
+| Audit Software | Audit and Financial Workflows |
 | WordPress Plugins | Custom Website Functionality |
-| Business Websites | Corporate and Professional Web Solutions |
+| Business Websites | Corporate & Professional Websites |
 | Internal Applications | Business Process Management |
 
-Explore my work and projects at [naimreza.com](https://naimreza.com).
+Explore more at **[naimreza.com](https://naimreza.com)**
 
 ---
 
-## Beyond the Code
+## AREAS OF INTEREST
 
-I enjoy learning about the intersection of business, finance and technology.
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
 
-My goal is to continue developing professionally in accounting and auditing while contributing to the technology industry through meaningful digital products and solutions.
+**01. TECHNOLOGY**
+
+Web Development, Software Engineering, Automation and Digital Products.
+
+</td>
+<td width="33%" valign="top">
+
+**02. FINANCE**
+
+Accounting, Auditing, Financial Reporting and Business Operations.
+
+</td>
+<td width="33%" valign="top">
+
+**03. BUSINESS**
+
+Entrepreneurship, Digital Strategy and Technology-driven Solutions.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Get in Touch
-
-Interested in technology, business, finance or collaboration?
-
-Feel free to connect.
-
-| Platform | Link |
-|:--|:--|
-| Website | [naimreza.com](https://naimreza.com) |
-| Company | [digitaldevhouse.com](https://digitaldevhouse.com) |
-| Email | [naim@naimreza.com](mailto:naim@naimreza.com) |
-
----
+## CONNECT
 
 <div align="center">
+
+| WEBSITE | COMPANY | EMAIL |
+|:--:|:--:|:--:|
+| [naimreza.com](https://naimreza.com) | [Digital Dev House](https://digitaldevhouse.com) | [Get in Touch](mailto:naim@naimreza.com) |
+
+<br/>
 
 **Think Clearly. Build Thoughtfully. Keep Growing.**
 
