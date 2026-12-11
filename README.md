@@ -166,4 +166,4 @@ If you have a project in mind, a question about WordPress, or you just want to t
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=120&section=footer" width="100%" alt="Footer" />
 
-</div>" ei code diye design kora tumi ei information use kore unique and modern look dea first e html css diye template ta create koro jeno ami change korte pari pore final hole .md code kore diyo
+</div>
