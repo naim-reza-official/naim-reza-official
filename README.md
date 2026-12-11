@@ -1,183 +1,169 @@
-
 <div align="center">
 
-# NAIM REZA
+<a href="https://naimreza.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Articled+Student+at+Mahfel+Huq+%26+Co.;Accounting+%26+Information+Systems+background;WordPress+and+WooCommerce+developer;Building+useful+tools+for+real+work" alt="Typing intro" />
+</a>
 
-**Articled Student · Web Developer · Co-Founder**
+<br />
 
-Dhaka, Bangladesh
-
-[Website](https://naimreza.com) &nbsp; · &nbsp;
-[Digital Dev House](https://digitaldevhouse.com) &nbsp; · &nbsp;
-[Email](mailto:naim@naimreza.com)
+<a href="https://naimreza.com"><img src="https://img.shields.io/badge/Website-naimreza.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://linkedin.com/in/naim-reza"><img src="https://img.shields.io/badge/LinkedIn-naim--reza-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://facebook.com/naimreza.nr"><img src="https://img.shields.io/badge/Facebook-naimreza.nr-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://youtube.com/@naimreza"><img src="https://img.shields.io/badge/YouTube-@naimreza-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
 </div>
 
----
+<br />
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+## 👋 Hello, I'm Naim
 
-### ABOUT ME
+I am an Articled Student at **Mahfel Huq & Co.** in Dhaka. My academic background is in Accounting & Information Systems, and I have spent more than six years building websites and small web tools.
 
-I'm Naim Reza, an Articled Student at **Mahfel Huq & Co.** and Co-Founder of **Digital Dev House**.
+My work has two sides that fit together well. One side is understanding how a business runs, from the books to the audit trail. The other side is building digital tools that make that work easier for the people doing it.
 
-My interests combine accounting, auditing, finance and technology. I enjoy building practical digital solutions and exploring how technology can improve business operations.
+<p>
+<img src="https://img.shields.io/badge/CA-In%20Progress-1F6FEB?style=flat-square" alt="CA in progress" />&nbsp;<img src="https://img.shields.io/badge/Digital%20Projects-43%2B-2EA043?style=flat-square" alt="43 plus projects" />&nbsp;<img src="https://img.shields.io/badge/Digital%20Experience-6%2B%20Years-8957E5?style=flat-square" alt="6 plus years" />&nbsp;<img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-6E7681?style=flat-square" alt="Dhaka, Bangladesh" />
+</p>
 
-</td>
-<td width="50%" valign="top">
+<br />
 
-### CURRENTLY
+## 🧭 What I'm doing now
 
-**Professional Career**
+- 📚 Completing my articleship at Mahfel Huq & Co. on the Chartered Accountancy path
+- 🧾 Learning accounting, audit and business advisory from real client work
+- 💻 Building WordPress plugins and web apps on the side
+- 🌱 Trying to get a little better at both, every week
 
-Articled Student  
-Mahfel Huq & Co.
+<br />
 
-**Entrepreneurship**
-
-Co-Founder  
-Digital Dev House
-
-**Location**
-
-Dhaka, Bangladesh
-
-</td>
-</tr>
-</table>
-
----
-
-## PROFESSIONAL EXPERIENCE
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-**01 / MAHFEL HUQ & CO.**
-
-Articled Student
-
-- Audit & Assurance
-- Financial Reporting
-- Accounting & Finance
-- Professional Practice
-
-<a href="https://mahfelhuq.com">mahfelhuq.com ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-**02 / DIGITAL DEV HOUSE**
-
-Co-Founder
-
-- Web Development
-- Software Development
-- Business Applications
-- Digital Solutions
-
-<a href="https://digitaldevhouse.com">digitaldevhouse.com ↗</a>
-
-</td>
-</tr>
-</table>
-
----
-
-## TECHNICAL EXPERTISE
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-**DEVELOPMENT**
-
-| Category | Skills |
-|:--|:--|
-| Frontend | HTML, CSS, JavaScript |
-| Frameworks | Bootstrap, jQuery |
-| Backend | PHP |
-| Database | MySQL |
-| CMS | WordPress |
-
-</td>
-<td width="50%" valign="top">
-
-**TOOLS & SPECIALITIES**
-
-| Category | Skills |
-|:--|:--|
-| Development | Custom Plugins, Web Apps |
-| Websites | Static & Dynamic Websites |
-| Tools | Git, GitHub, VS Code |
-| Security | Website Security |
-| Infrastructure | Hosting, Cloudflare |
-
-</td>
-</tr>
-</table>
-
----
-
-## SELECTED PROJECTS
-
-| PROJECT | DESCRIPTION |
-|:--|:--|
-| Stock Flow | Wholesale Inventory Management |
-| Audit Software | Audit and Financial Workflows |
-| WordPress Plugins | Custom Website Functionality |
-| Business Websites | Corporate & Professional Websites |
-| Internal Applications | Business Process Management |
-
-Explore more at **[naimreza.com](https://naimreza.com)**
-
----
-
-## AREAS OF INTEREST
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-
-**01. TECHNOLOGY**
-
-Web Development, Software Engineering, Automation and Digital Products.
-
-</td>
-<td width="33%" valign="top">
-
-**02. FINANCE**
-
-Accounting, Auditing, Financial Reporting and Business Operations.
-
-</td>
-<td width="33%" valign="top">
-
-**03. BUSINESS**
-
-Entrepreneurship, Digital Strategy and Technology-driven Solutions.
-
-</td>
-</tr>
-</table>
-
----
-
-## CONNECT
+## 🛠️ Tools I work with
 
 <div align="center">
 
-| WEBSITE | COMPANY | EMAIL |
-|:--:|:--:|:--:|
-| [naimreza.com](https://naimreza.com) | [Digital Dev House](https://digitaldevhouse.com) | [Get in Touch](mailto:naim@naimreza.com) |
-
-<br/>
-
-**Think Clearly. Build Thoughtfully. Keep Growing.**
-
-<sub>© Naim Reza</sub>
+<img src="https://skillicons.dev/icons?i=wordpress,php,js,html,css,git,github&perline=7" alt="Tech stack" />
 
 </div>
+
+<br />
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🌐 WordPress**<br />
+Responsive websites, custom plugins and clean admin screens that are easy to use.
+
+</td>
+<td width="33%" valign="top">
+
+**🛒 WooCommerce**<br />
+Store customisation and plugins, such as thermal receipt printing.
+
+</td>
+<td width="33%" valign="top">
+
+**⚙️ Web mini software**<br />
+Small browser based tools built with Google Apps Script.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**⚡ Static websites**<br />
+Fast and simple sites that are easy to maintain.
+
+</td>
+<td width="33%" valign="top">
+
+**🧮 Accounting & Finance**<br />
+An academic base in Accounting & Information Systems.
+
+</td>
+<td width="33%" valign="top">
+
+**🔍 Audit & Practice**<br />
+Practical learning through articleship and structured study.
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## 🚀 Selected projects
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 💊 MediCare POS
+
+A pharmacy inventory web app with accounting based on IAS 2.
+
+<a href="https://naimreza.com/digital-project/pharmacy-pos-google-apps-script-and-ias-2-web-app/"><img src="https://img.shields.io/badge/View%20Project-0A66C2?style=for-the-badge" alt="View MediCare POS" /></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🧾 Thermal Print Pro
+
+A WooCommerce plugin that prints receipts on thermal printers.
+
+<a href="https://naimreza.com/digital-project/thermal-print-pro-woocommerce-thermal-receipt-plugin/"><img src="https://img.shields.io/badge/View%20Project-0A66C2?style=for-the-badge" alt="View Thermal Print Pro" /></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🔐 MHC Private Vault
+
+A WordPress plugin for keeping and managing private documents.
+
+<a href="https://naimreza.com/digital-project/mhc-private-vault-document-management-plugin/"><img src="https://img.shields.io/badge/View%20Project-0A66C2?style=for-the-badge" alt="View MHC Private Vault" /></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://naimreza.com/digital-projects/">See all projects on my website →</a>
+
+</div>
+
+<br />
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=naim-reza-official&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naim-reza-official&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=naim-reza-official&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+
+</div>
+
+<br />
+
+## 💬 Let's connect
+
+If you have a project in mind, a question about WordPress, or you just want to talk about accounting and technology, feel free to reach out.
+
+<div align="center">
+
+<a href="https://naimreza.com/contact/"><img src="https://img.shields.io/badge/Get%20in%20Touch-1F6FEB?style=for-the-badge&logo=maildotru&logoColor=white" alt="Get in touch" /></a>
+
+</div>
+
+<br />
+
+<div align="center">
+
+<sub>Stay curious. Do the work properly. Keep getting better.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=120&section=footer" width="100%" alt="Footer" />
+
+</div>" ei code diye design kora tumi ei information use kore unique and modern look dea first e html css diye template ta create koro jeno ami change korte pari pore final hole .md code kore diyo
